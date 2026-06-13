@@ -1,0 +1,17 @@
+site_name: My Docs
+theme:
+  name: material
+
+# Extensiones necesarias para cumplir con los requisitos de tu tarea
+markdown_extensions:
+  - pymdownx.superfences # Para bloques de código avanzados
+  - pymdownx.tabbed:     # Para los bloques de código con pestañas (tabs)
+      alternate_style: true
+  - admonition           # Para los bloques de notas, advertencias (tip, warning, note)
+  - pymdownx.details     # Soporte extra para las notas desplegables
+
+# Definición de la navegación (Paso 5 de tus instrucciones)
+nav:
+  - Inicio: index.md
+  - Características: caracteristicas.md
+  - Guía de Uso: guia.md
